@@ -61,7 +61,7 @@
 
 
 | SL. No. | Subsystem|
+|---------|----------|
 | 1 | Balancing Unit|
 | 2 | Sensing unit|
 | 3 | Indicating unit|
- 
