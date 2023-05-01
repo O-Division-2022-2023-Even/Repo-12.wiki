@@ -65,3 +65,25 @@
 | 1 | Balancing Unit|
 | 2 | Sensing unit|
 | 3 | Indicating unit|
+
+## Interaction Details
+
+
+|Balancing unit  | Indicating Unit | Sensing Unit |
+|----------------|-----------------|--------------|
+| Spatial | No | No |   
+| Data | Yes | Yes |   
+| Material | No | No | 
+   
+| Indication | Balancing unit | Sensing Unit |   
+|------------|----------------|--------------|
+| Spatial | No | Yes |   
+| Data | No | Yes |   
+| Material | No | Yes |  
+ 
+| Sensing | Indicating Unit | Balancing Unit | 
+|---------|-----------------|----------------|  
+| Spatial | Yes | No |    
+| Data | Yes | No |   
+| Material | Yes | No |    
+
