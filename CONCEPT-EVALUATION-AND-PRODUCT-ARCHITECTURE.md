@@ -54,4 +54,14 @@
 | |Cost Effectiveness | p | Feasible|
 | |Aesthetics | nn | Not realistic as balancing bot on ball|
 
+## 6.3 Function Clustering
+![Screenshot 2023-05-01 205921](https://user-images.githubusercontent.com/130491966/235490579-fcddac0e-2da2-4c90-8d8e-1b477473af4e.png)
 
+## Interaction with the 
+
+
+| SL. No. | Subsystem|
+| 1 | Balancing Unit|
+| 2 | Sensing unit|
+| 3 | Indicating unit|
+ 
