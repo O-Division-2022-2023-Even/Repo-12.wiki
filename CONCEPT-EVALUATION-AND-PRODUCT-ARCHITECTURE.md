@@ -57,7 +57,7 @@
 ## 6.3 Function Clustering
 ![Screenshot 2023-05-01 205921](https://user-images.githubusercontent.com/130491966/235490579-fcddac0e-2da2-4c90-8d8e-1b477473af4e.png)
 
-## Interaction with the 
+## 6.4 Interaction with the 
 
 
 | SL. No. | Subsystem|
@@ -66,23 +66,19 @@
 | 2 | Sensing unit|
 | 3 | Indicating unit|
 
-## Interaction Details
+## 6.4.1Interaction Details
 
 
-|Balancing unit  | Indicating Unit | Sensing Unit |
+|**Balancing unit**  | Indicating Unit | Sensing Unit |
 |----------------|-----------------|--------------|
 | Spatial | No | No |   
 | Data | Yes | Yes |   
-| Material | No | No | 
-   
-| Indication | Balancing unit | Sensing Unit |   
-|------------|----------------|--------------|
+| Material | No | No |    
+| **Indication** | Balancing unit | Sensing Unit |   
 | Spatial | No | Yes |   
 | Data | No | Yes |   
 | Material | No | Yes |  
- 
-| Sensing | Indicating Unit | Balancing Unit | 
-|---------|-----------------|----------------|  
+|**Sensing**| Indicating Unit | Balancing Unit | 
 | Spatial | Yes | No |    
 | Data | Yes | No |   
 | Material | Yes | No |    
