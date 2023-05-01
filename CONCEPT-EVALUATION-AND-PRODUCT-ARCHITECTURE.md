@@ -38,7 +38,7 @@
 || Durability | p | Good durablity due to wheels and proper seign|
 | |Cost Effectiveness | n | Cost is more due to more components used and bluetooth sensors|
 | |Aesthetics | p | Simple and futuristic design|
-| 3 | Stability | n | As the bot balances on wheels it quite difficult to achieve the desired stability|
+| 3 | Stability | n | As the bot balances on ball it quite difficult to achieve the desired stability|
 | |Efficiency | o |  
 | |Durability | p | Durable more than datum.|
 | |Cost Effectiveness | nn | Parts are costly.|
