@@ -8,16 +8,17 @@ Sl.no  | Objectives | Objectives list | Weights
 3 | A sleek, modern and futuristic design would be preferred | Aesthetically Pleasing | 7
 
 
-| Design Objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4 | Design 5|
-|-------------------|---------|----------|----------|----------|----------|---------|
-| Stability | 9 | Datum | p | n | pp | n|
-| Efficiency | 8 | Datum | p | o | pp | pp|
-| Durability | 7 | Datum | p | p | p | nn|
-| Cost Effectiveness | 6 | Datum | n | nn | p | p|
-| Aesthetics | 5 | Datum | p | p | n | nn|
-| Score(+) |   | 0 | 4 | 12 | 47 | 22|
-| Score (-) |   | 0 | 1 | 21 | -5 | -33|
-| Total |   | 0 | 3 | -9 | 42 | -9|
+
+  | Design Objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4 | Design 5
+-- | -- | -- | -- | -- | -- | -- | --
+  | Balancing the machine | 9 | Datum | p | n | pp | 0
+  | Balancing on all types of terrain | 8 | Datum | pp | p | pp | pp
+  | Aesthetically pleasing | 7 | Datum | p | p | p | nn
+  | Score(+) |   | 0 | 24 | 15 | 41 | 16
+  | Score (-) |   | 0 | 0 | 9 | 0 | 14
+  | Total |   | 0 | 24 | 6 | 41 | 2
+
+
 
 ## 6.2 JUSTIFICATIONS FOR SCORE GIVEN
 
@@ -52,7 +53,6 @@ Sl.no  | Objectives | Objectives list | Weights
 | |Aesthetics | nn | Not realistic as balancing bot on ball|
 
 ## 6.3 Function Clustering
-![Screenshot 2023-05-01 205921](https://user-images.githubusercontent.com/130491966/235490579-fcddac0e-2da2-4c90-8d8e-1b477473af4e.png)
 
 ## 6.4 Interaction Details
 
