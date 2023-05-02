@@ -54,6 +54,8 @@ Sl.no  | Objectives | Objectives list | Weights
 
 ## 6.3 Function Clustering
 
+![image](https://user-images.githubusercontent.com/130491966/235579328-bcd35c0e-ee93-4eb4-be81-ee5913e91d9b.png)
+
 ## 6.4 Interaction Details
 
 
