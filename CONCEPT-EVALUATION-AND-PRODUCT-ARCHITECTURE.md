@@ -1,16 +1,13 @@
 # 6.1 PUGH CHART
 
-  | Objectives | Weights |  
+
+Sl.no  | Objectives | Objectives list | Weights
 -- | -- | -- | --
-  | Stability | 9 |  
-  | Efficiency | 8 |  
-  | Durability | 7 |  
-  | Cost Effectiveness | 6 |  
-  | Aesthetics | 5 |
-  
+1 | The purpose of a machine is to keep a stick balanced in an upright position without human intervention. | Balancing the machine | 9
+2 | It may be used on all types of terrain. | Balancing on all types of terrain | 8
+3 | A sleek, modern and futuristic design would be preferred | Aesthetically Pleasing | 7
 
 
-  
 | Design Objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4 | Design 5|
 |-------------------|---------|----------|----------|----------|----------|---------|
 | Stability | 9 | Datum | p | n | pp | n|
@@ -57,29 +54,24 @@
 ## 6.3 Function Clustering
 ![Screenshot 2023-05-01 205921](https://user-images.githubusercontent.com/130491966/235490579-fcddac0e-2da2-4c90-8d8e-1b477473af4e.png)
 
-## 6.4 Interaction with the 
+## 6.4 Interaction Details
 
 
 | SL. No. | Subsystem|
 |---------|----------|
 | 1 | Balancing Unit|
-| 2 | Sensing unit|
-| 3 | Indicating unit|
+| 2 | Indicating unit|
 
 ## 6.4.1Interaction Details
 
 
-|**Balancing unit**  | Indicating Unit | Sensing Unit |
-|----------------|-----------------|--------------|
-| Spatial | No | No |   
-| Data | Yes | Yes |   
-| Material | No | No |    
-| **Indication** | Balancing unit | Sensing Unit |   
-| Spatial | No | Yes |   
-| Data | No | Yes |   
-| Material | No | Yes |  
-|**Sensing**| Indicating Unit | Balancing Unit | 
-| Spatial | Yes | No |    
-| Data | Yes | No |   
-| Material | Yes | No |    
+|**Balancing unit**  | Indicating Unit | 
+|----------------|-----------------|
+| Spatial | No |   
+| Data | Yes | 
+| Material | No |    
+| **Indication** | Balancing unit | 
+| Spatial | No |
+| Data | No |   
+| Material | No | 
 
