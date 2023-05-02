@@ -9,6 +9,7 @@ Sl.no  | Objectives | Objectives list | Weights
 
 
 
+
   | Design Objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4 | Design 5
 -- | -- | -- | -- | -- | -- | -- | --
   | Balancing the machine | 9 | Datum | p | n | pp | 0
