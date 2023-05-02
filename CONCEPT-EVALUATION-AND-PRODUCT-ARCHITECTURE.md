@@ -23,35 +23,28 @@ Sl.no  | Objectives | Objectives list | Weights
 
 ## 6.2 JUSTIFICATIONS FOR SCORE GIVEN
 
-
-
+ 
 | Design No. | Objective | Score Allocated | Justification for the Score|
 |------------|-----------|-----------------|----------------------------|
-| 1 | Stability | Datum | Good stability due to the two tip supports and propeller|
-| |Efficiency | Datum | Low efficiency due to the use of li-po battery|
-|| Durability | Datum | Moderate durability due to the sleek structure|
-| |Cost Effectiveness | Datum | Cost effective since most of the materials are cheap|
-| |Aesthetics | Datum | Model of good and attractive design whose structure is 3d printed|
-| 2 | Stability | p | Good grip because of wheels|
-| |Efficiency | z | Same as datum|
-|| Durability | p | Good durablity due to wheels and proper seign|
-| |Cost Effectiveness | n | Cost is more due to more components used and bluetooth sensors|
-| |Aesthetics | p | Simple and futuristic design|
-| 3 | Stability | n | As the bot balances on ball it quite difficult to achieve the desired stability|
-| |Efficiency | o |  
-| |Durability | p | Durable more than datum.|
-| |Cost Effectiveness | nn | Parts are costly.|
-| |Aesthetics | p | Futuristing and good design.|
-| 4 | Stability | pp | Highly stable and even can balance on finger  tip|
-| |Efficiency | pp | No  multiple inputs involved and henced will be more efficient|
-| |Durability | p | As components can be integrated and dismantled can be used|
-| |Cost Effectiveness | p | Comparitively cheaper|
-| |Aesthetics | n | Not realistic as balancing bot on ball|
-| 5 | Stability | n | Equally as datum|
-| |Efficiency | pp | As efficient as datum|
-| |Durability | nn |  |
-| |Cost Effectiveness | p | Feasible|
-| |Aesthetics | nn | Not realistic as balancing bot on ball|
+| 1 | Balancing the machine | Datum | Desired balance can be achieved due to the tip supporst and propellers|
+| |Balnacing on all types of terrain | Datum | Balances on all types of terrain as it has two tips|
+| |Aesthetically Pleasing | Datum | Model of good and attractive design whose structure is 3d printed|
+| 2 | Balnancing the machine | p | Good grip because of wheels|
+| |Balnancing on all types of terrain | pp | As the bot balances on wheels  and thus it balances on all types of terrain|
+| |Aesthetically Pleasing | p | Simple and futuristic design|
+| 3 | Balancing the machine | n | As the bot balances on ball it is quite difficult to achieve the desired stability|
+| |Balancing on all types  of terrain | p | Desired balance cannot be achieved on smooth surfaces|
+| |Aesthetically Pleasing | p | Futuristing and good design|
+| 4 | Balancing the machine | pp | Good balance can be achieved  on small area and can even balance on finger tip|
+| |Balnacing on all types of terrain | pp | balancing on all terrains is easier due to equal load distribution|
+| |Aesthetically Pleasing | p | Appealing due to the reaction wheels and unique design|
+| 5 | Balancing the machine | 0 | Moderate balance can be achieved|
+| |Balancing on all types of terrain | pp | balancing on all terrains is easier due to equal load distribution|
+| |Aesthetically Pleasing | nn | Quite Appealing|
+
+
+
+
 
 ## 6.3 Function Clustering
 
