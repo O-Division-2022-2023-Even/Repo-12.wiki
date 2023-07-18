@@ -7,6 +7,7 @@
  |Acrylic Sheets|0.145|0.055|0.006|0.00004785|0.056|2|0.00000957|0.112||117|13.104|
  |Acrylic Sheets|0.116|-|0.01|0.00010568|0.125|2|0.0002113|0.25||117|29.25|
  |Acrylic Sheets|0.041,0.060|-|0.005|0.00002781|0.03295|2|0.000005562|0.5||117|58.5|
- 
+
+Polycarbonate can be used as an alternate of acrylic sheet which has lesser embodied energy of 112MJ.
  
  
