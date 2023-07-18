@@ -9,5 +9,7 @@
  |Acrylic Sheets|0.041,0.060|-|0.005|0.00002781|0.03295|2|0.000005562|0.5||117|58.5|
 
 Polycarbonate can be used as an alternate of acrylic sheet which has lesser embodied energy of 112MJ.
+![image](https://github.com/O-Division-2022-2023-Even/Repo-12/assets/130491966/3f838230-8fd2-4b05-a56a-6b1f0e8ddbc4)
+
  
  
