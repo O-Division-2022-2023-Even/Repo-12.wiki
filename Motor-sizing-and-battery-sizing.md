@@ -1,4 +1,4 @@
-
+### Motor sizing and battery sizing
 Volume of the wheel = 482.04 cubic cm
 
 Volume of the 2 wheels=964.08 cubic cm
