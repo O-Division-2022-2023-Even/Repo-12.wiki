@@ -11,4 +11,4 @@ torque =8.51186232*6 = 51.0711 Ncm = 5.207802 kgcm
 
 Factor of safety =5.207802 * 1.2 = 6.24936 kgcm
 
-We will use the 3 dc motor of 100 rpm and two adapter of 12V
+We will use the 2 dc motor of 100 rpm and two adapter of 12V
