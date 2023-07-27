@@ -57,7 +57,7 @@ Sl.no  | Objectives | Objectives list | Weights
 | SL. No. | Subsystem|
 |---------|----------|
 | 1 | Balancing Unit|
-| 2 | Indicating unit|
+
 
 ## 6.4.1Interaction Details
 
