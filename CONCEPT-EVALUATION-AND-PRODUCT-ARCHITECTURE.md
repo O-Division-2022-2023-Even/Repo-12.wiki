@@ -62,13 +62,9 @@ Sl.no  | Objectives | Objectives list | Weights
 ## 6.4.1Interaction Details
 
 
-|**Balancing unit**  | Indicating Unit | 
-|----------------|-----------------|
+|**Balancing unit**|  | 
+|------------------|--|
 | Spatial | No |   
 | Data | Yes | 
 | Material | No |    
-| **Indication** | Balancing unit | 
-| Spatial | No |
-| Data | No |   
-| Material | No | 
 
