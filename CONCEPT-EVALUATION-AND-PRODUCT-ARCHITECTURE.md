@@ -48,7 +48,8 @@ Sl.no  | Objectives | Objectives list | Weights
 
 ## 6.3 Function Clustering
 
-![image](https://user-images.githubusercontent.com/130491966/235579328-bcd35c0e-ee93-4eb4-be81-ee5913e91d9b.png)
+![image](https://github.com/O-Division-2022-2023-Even/Repo-12/assets/130491966/2798a81c-88cd-4107-977e-6687bb572562)
+
 
 ## 6.4 Interaction Details
 
