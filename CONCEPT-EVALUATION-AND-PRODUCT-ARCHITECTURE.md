@@ -3,7 +3,7 @@
 
 Sl.no  | Objectives | Objectives list | Weights
 -- | -- | -- | --
-1 | The purpose of a machine is to keep a stick balanced in an upright position without human intervention. | Balancing the machine | 9
+1 | The purpose of a machine is to keep a bot balanced in an upright position without human intervention. | Balancing the machine | 9
 2 | It may be used on all types of terrain. | Balancing on all types of terrain | 8
 3 | A sleek, modern and futuristic design would be preferred | Aesthetically Pleasing | 7
 
